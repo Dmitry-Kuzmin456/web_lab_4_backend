@@ -17,6 +17,6 @@ public class PointRequest {
 
     @NotNull
     @Min(-3)
-    @Max(5) // В задании сказано радиус может быть -3...5, но логически радиус > 0
+    @Max(5)
     private Double r;
 }

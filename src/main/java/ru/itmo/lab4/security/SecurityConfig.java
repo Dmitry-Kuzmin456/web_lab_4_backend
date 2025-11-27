@@ -26,7 +26,7 @@ public class SecurityConfig {
                         .requestMatchers("/api/auth/**").permitAll()
                         .anyRequest().authenticated()
                 )
-                .httpBasic(Customizer.withDefaults()); // Включаем Basic Auth
+                .httpBasic(Customizer.withDefaults());
         return http.build();
     }
 }

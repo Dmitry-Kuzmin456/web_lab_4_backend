@@ -1,5 +1,6 @@
 package ru.itmo.lab4.controller;
 
+import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.core.userdetails.UserDetails;
@@ -19,14 +20,12 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/points")
 @CrossOrigin
+@RequiredArgsConstructor
 public class PointController {
 
-    @Autowired
-    PointRepository pointRepository;
-    @Autowired
-    UserRepository userRepository;
-    @Autowired
-    AreaCheckService areaCheckService;
+    private final PointRepository pointRepository;
+    private final UserRepository userRepository;
+    private final AreaCheckService areaCheckService;
 
     @GetMapping
     public List<Point> getPoints(@AuthenticationPrincipal UserDetails userDetails) {
