@@ -2,6 +2,7 @@ package ru.itmo.lab4.model;
 
 import jakarta.persistence.*;
 import lombok.Data;
+import lombok.Setter;
 
 import java.time.LocalDateTime;
 

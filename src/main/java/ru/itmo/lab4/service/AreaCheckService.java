@@ -4,6 +4,10 @@ import org.springframework.stereotype.Service;
 
 @Service
 public class AreaCheckService {
+    /**
+     * валидация
+     * @author Vladlenblch
+     */
     public boolean check(double x, double y, double r) {
         if (r <= 0) {
             return false;

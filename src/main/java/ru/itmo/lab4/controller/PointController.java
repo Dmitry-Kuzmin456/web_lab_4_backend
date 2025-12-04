@@ -1,10 +1,11 @@
 package ru.itmo.lab4.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
+
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.web.bind.annotation.*;
+
 import ru.itmo.lab4.dto.PointRequest;
 import ru.itmo.lab4.model.Point;
 import ru.itmo.lab4.model.User;
